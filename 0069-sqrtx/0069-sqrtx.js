@@ -18,5 +18,5 @@ var mySqrt = function(x) {
             right=mid-1;
         }
     }
-    return result
+    return right
 };
