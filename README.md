@@ -6,6 +6,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/pranjalkuhikar/LeetCode_Solutions/tree/main/0009-palindrome-number/) | Easy |
+| [0069-sqrtx](https://github.com/pranjalkuhikar/LeetCode_Solutions/tree/main/0069-sqrtx/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -16,6 +17,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/pranjalkuhikar/LeetCode_Solutions/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0069-sqrtx](https://github.com/pranjalkuhikar/LeetCode_Solutions/tree/main/0069-sqrtx/) | Easy |
 | [0704-binary-search](https://github.com/pranjalkuhikar/LeetCode_Solutions/tree/main/0704-binary-search/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -38,4 +40,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0680-valid-palindrome-ii](https://github.com/pranjalkuhikar/LeetCode_Solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/pranjalkuhikar/LeetCode_Solutions/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
