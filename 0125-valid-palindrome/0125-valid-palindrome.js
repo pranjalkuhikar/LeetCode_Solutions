@@ -14,4 +14,4 @@ var isPalindrome = function(s) {
         right--;
     }
     return true;
-}
+};
