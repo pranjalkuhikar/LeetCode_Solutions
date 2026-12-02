@@ -7,11 +7,11 @@
 function firstPos(nums,target){
     let left=0;
     let right=nums.length-1;
-    let firstIdx=-1;
+    let first=-1;
     while(left<=right){
         let mid=Math.floor(left+(right-left)/2);
         if(nums[mid]===target){
-            firstIdx=mid;
+            first=mid
             right=mid-1;
         }else if(nums[mid]<target){
             left=mid+1;
@@ -19,17 +19,17 @@ function firstPos(nums,target){
             right=mid-1;
         }
     }
-    return firstIdx;
+    return first;
 }
 
 function lastPos(nums,target){
     let left=0;
     let right=nums.length-1;
-    let lastIdx=-1;
+    let last=-1;
     while(left<=right){
         let mid=Math.floor(left+(right-left)/2);
         if(nums[mid]===target){
-            lastIdx=mid;
+            last=mid
             left=mid+1;
         }else if(nums[mid]<target){
             left=mid+1;
@@ -37,17 +37,17 @@ function lastPos(nums,target){
             right=mid-1;
         }
     }
-    return lastIdx;
+    return last;
 }
 
 var searchRange = function(nums, target) {
-    if(nums.length==0 || nums == null){
-        return [-1,-1]
-    }
-    let first = firstPos(nums,target);
-    if(first===-1){
+    if(nums===null || nums.length===0){
         return [-1,-1];
     }
-    let last = lastPos(nums,target);
+    let first=firstPos(nums,target);
+    if(first===-1){
+        return[-1,-1];
+    }
+    let last=lastPos(nums,target);
     return [first,last]
 };
