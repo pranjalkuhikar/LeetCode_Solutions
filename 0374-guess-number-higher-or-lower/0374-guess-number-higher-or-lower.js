@@ -11,16 +11,14 @@
  * @param {number} n
  * @return {number}
  */
-
 var guessNumber = function(n) {
-    let left = 0;
-    let right = n;
+    let left=0;
+    let right=n;
     while(left<=right){
         let mid=Math.floor(left+(right-left)/2);
-        let guessResult=guess(mid);
-        if(guessResult===0){
-            return mid;
-        }else if(guessResult==1){
+        if(guess(mid)===0){
+            return mid; 
+        }else if(guess(mid)===1){
             left=mid+1;
         }else{
             right=mid-1;
