@@ -23,7 +23,7 @@ var solution = function(isBadVersion) {
         while(left<=right){
             let mid=Math.floor(left+(right-left)/2);
             if(isBadVersion(mid)===true) right=mid-1;
-            else if(isBadVersion(mid)===false) left=mid+1;
+            else left=mid+1;
         }
         return left;
     };
