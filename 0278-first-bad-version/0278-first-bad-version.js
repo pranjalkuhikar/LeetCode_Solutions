@@ -24,7 +24,6 @@ var solution = function(isBadVersion) {
             let mid=Math.floor(left+(right-left)/2);
             if(isBadVersion(mid)===true) right=mid-1;
             else if(isBadVersion(mid)===false) left=mid+1;
-            // else return mid;
         }
         return left;
     };
