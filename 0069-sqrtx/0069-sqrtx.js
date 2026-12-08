@@ -3,18 +3,15 @@
  * @return {number}
  */
 var mySqrt = function(x) {
+    if (x === 0 || x === 1) return x;
     let left=0;
-    let right=x;
+    let right=Math.floor(x/2);
     while(left<=right){
-        let mid=Math.floor(left+(right-left)/2);
+        let mid = Math.floor(left+(right-left)/2);
         let sq=mid*mid;
-        if(sq===x){
-            return mid;
-        }else if(sq<x){
-            left=mid+1
-        }else{
-            right=mid-1;
-        }
+        if(sq===x) return mid;
+        else if(sq<x) left=mid+1;
+        else right=mid-1;
     }
-    return right
+    return right;
 };
