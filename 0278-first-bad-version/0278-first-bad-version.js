@@ -20,13 +20,11 @@ var solution = function(isBadVersion) {
     return function(n) {
         let left=1;
         let right=n;
-        while(left<right){
+        while(left<=right){
             let mid=Math.floor(left+(right-left)/2);
-            if(isBadVersion(mid)){
-                right=mid;
-            }else{
-                left=mid+1
-            }
+            if(isBadVersion(mid)===true) right=mid-1;
+            else if(isBadVersion(mid)===false) left=mid+1;
+            else return mid;
         }
         return left;
     };
